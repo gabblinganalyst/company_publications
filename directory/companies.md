@@ -1,6 +1,6 @@
-# Company-Level Metadata
+# Company Metadata Table
 
-[&larr; Back to Directory README](../README.md) · [Ecosystem Coverage Table](ecosystems.md) · [Supply Chain Coverage Table](supply_chains.md)
+[&larr; Back to Directory README](../README.md) · [Company Coverage Table](company_coverage.md) · [Ecosystem Coverage Table](ecosystems.md) · [Supply Chain Coverage Table](supply_chains.md)
 
 | # | Company | Parent Company | Country / Territory / Region | Ecosystems | Supply Chains | Primary Newsroom | Additional Newsrooms | RSS / Atom Feeds | Research | Changelogs | Whitepapers | Magazines | Case Studies | Community Events | Model Deprecations | Responsible AI | Status | Subscription Pricing | API Pricing | GitHub | Hugging Face | arXiv | Discord | X | LinkedIn | Instagram | TikTok | YouTube | Threads | Weibo | QQ | DevRel X | DevRel Threads | DevRel Instagram |
 | ---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |

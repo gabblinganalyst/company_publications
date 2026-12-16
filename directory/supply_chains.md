@@ -1,6 +1,6 @@
 # Supply Chain Coverage (24)
 
-[&larr; Back to Directory README](../README.md) · [Company-Level Metadata](companies.md) · [Ecosystem Coverage](ecosystems.md)
+[&larr; Back to Directory README](../README.md) · [Company Coverage Table](company_coverage.md) · [Company Metadata Table](companies.md) · [Ecosystem Coverage Table](ecosystems.md)
 
 | # | Supply Chain Node |
 | ---: | :--- |
